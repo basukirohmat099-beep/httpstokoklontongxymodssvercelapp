@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1117"><meta name="description" content="XFLOSDS Market Store — katalog produk digital.">
+<title>XFLOSDS — Market Store</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">X</span><span id="brandName">XFLOSDS<span class="brand-light"> MARKET</span></span></a><nav><a href="#catalog">Katalog</a><a href="#about">Tentang</a></nav><button class="cart-pill" id="openCart"><span>Keranjang</span><b id="cartCount">0</b></button></header>
+<main id="home">
+<section class="hero"><div class="hero-copy"><div class="eyebrow"><i></i> DIGITAL MARKETPLACE</div><h1>Yang kamu cari,<br><em>ada di sini.</em></h1><p id="tagline">Temukan produk digital pilihanmu.</p><a class="primary-btn" href="#catalog">Jelajahi produk <span>↗</span></a><div class="hero-foot"><span>MUDAH</span><span class="dot">·</span><span>CEPAT</span><span class="dot">·</span><span>TERPERCAYA</span></div></div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="glass-card"><div class="glass-top"><span>MARKET / 001</span><span class="live"><i></i> ONLINE</span></div><div class="glass-symbol">X<span>.</span></div><div class="glass-bottom"><span>CURATED DIGITAL GOODS</span><span>EST. 2026</span></div></div><div class="float-tag">SIMPLE. SOLID. SECURE.</div></div></section>
+<section class="catalog section" id="catalog"><div class="section-head"><div><div class="eyebrow">PILIHAN KAMI</div><h2>Jelajahi katalog<span>.</span></h2></div><div class="catalog-tools"><label class="search"><span>⌕</span><input id="search" placeholder="Cari produk..." autocomplete="off"></label><span class="product-total" id="productTotal">0 PRODUK</span></div></div><div class="product-grid" id="products"><div class="loading">Menyiapkan katalog<span>...</span></div></div></section>
+<section class="about section" id="about"><div class="about-number">01 / ABOUT</div><div><h2>Belanja digital,<br><em>tanpa ribet.</em></h2><p>Katalog dibuat ringkas supaya kamu bisa fokus menemukan produk yang dibutuhkan. Pilih produk, masukkan ke keranjang, lalu lanjutkan pesanan melalui Telegram.</p><a class="text-link" id="contactLink" href="https://t.me/Lyanz_Reals" target="_blank" rel="noreferrer">Hubungi customer service ↗</a></div><div class="about-stamp">X<br><small>MARKET STORE</small></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">X</span><span>XFLOSDS<span class="brand-light"> MARKET</span></span></a><span>© 2026 — MADE TO KEEP IT SIMPLE.</span><a href="#home">KEMBALI KE ATAS ↑</a></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="drawer"><div class="drawer-head"><div><div class="eyebrow">YOUR SELECTION</div><h3>Keranjang</h3></div><button class="close" id="closeCart" aria-label="Tutup">×</button></div><div id="cartItems" class="cart-items"><p class="empty">Keranjangmu masih kosong.</p></div><div class="drawer-bottom"><div class="total-line"><span>Total</span><strong id="cartTotal">Rp0</strong></div><button class="checkout" id="checkout">Lanjut ke Telegram <span>↗</span></button><small>Pesanan akan dikonfirmasi oleh admin melalui Telegram.</small></div></aside>
+<div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
